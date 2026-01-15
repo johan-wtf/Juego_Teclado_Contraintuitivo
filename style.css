@@ -2,7 +2,15 @@ html,
 body {
   margin: 0;
   padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* OBLIGATORIO: Corta cualquier sobrante */
+  background-color: #050a0f;
 }
+
 canvas {
   display: block;
+  position: absolute; /* Esto asegura que el canvas no ocupe espacio extra */
+  top: 0;
+  left: 0;
 }
